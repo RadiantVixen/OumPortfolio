@@ -91,7 +91,7 @@ export function ContactSection() {
             color: "rgba(0,0,0,0.4)",
           }}
         >
-          © 2025–2026 · Portfolio · Graphic Designer
+          © 2027–2028 · Portfolio · Graphic Designer
         </p>
       </div>
     </section>

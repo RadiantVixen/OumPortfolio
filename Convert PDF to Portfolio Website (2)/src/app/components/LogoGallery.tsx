@@ -1,4 +1,4 @@
-import imgEllipse1 from "../../imports/Group10/0d90911ee12577fa3f0f16670f17e2131dc09ad4.png";
+import imgRuchiCookies from "../../imports/Group10/ruchi-cookies.jpg";
 import imgEllipse3 from "../../imports/Group10/2416703d0bedc53af439a45c33d113cbaa7278f5.png";
 import imgEllipse5 from "../../imports/Group10/00b6709abd611f209746d5473164b3ac90f80012.png";
 import imgEllipse7 from "../../imports/Group10/fb5137c84737dbdf7075e39b483c3f55be18ed4f.png";
@@ -9,7 +9,7 @@ import imgEllipse18 from "../../imports/Group10/d5e74f9aa60cbd3758c9a767b808cd9e
 
 // Each row: pair of images (inner circle + outer frame)
 const logos = [
-  { id: "logo-1", img: imgEllipse1, alt: "Logo 1" },
+  { id: "logo-1", img: imgRuchiCookies, alt: "RUCHI Cookies logo — Made to Make You Delicious" },
   { id: "logo-2", img: imgEllipse3, alt: "Logo 2" },
   { id: "logo-3", img: imgEllipse5, alt: "Logo 3" },
   { id: "logo-4", img: imgEllipse7, alt: "Logo 4" },
@@ -32,17 +32,6 @@ export function LogoGallery() {
           ))}
         </div>
 
-        {/* Add more logos hint */}
-        <p
-          className="text-center mt-12 opacity-40"
-          style={{
-            fontFamily: "'Inter', sans-serif",
-            fontSize: "14px",
-            color: "#c53771",
-          }}
-        >
-          Add more logos to the gallery by updating the LogoGallery component
-        </p>
       </div>
     </section>
   );

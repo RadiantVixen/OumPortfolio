@@ -10,7 +10,11 @@ import { ProjectSection } from "./components/ProjectSection";
 import { NexstayShowcase } from "./components/NexstayShowcase";
 import { PottedPalsSection } from "./components/PottedPalsSection";
 import { ForesterCoffeeSection } from "./components/ForesterCoffeeSection";
-import { UXCategoryCover, NexDriveSection } from "./components/UXSection";
+import {
+  UXCategoryCover,
+  NexstayBookingSection,
+  NexDriveSection,
+} from "./components/UXSection";
 import { ContactSection } from "./components/ContactSection";
 
 // ─── Global animation ─────────────────────────────────────────────────────
@@ -97,10 +101,13 @@ export default function App() {
         {/* ── 11. UI / UX category cover ── */}
         <UXCategoryCover />
 
-        {/* ── 12. NexDrive Plaza UI/UX case study ── */}
+        {/* ── 12. NEXSTAY booking and confirmation UI/UX case study ── */}
+        <NexstayBookingSection />
+
+        {/* ── 13. NexDrive Plaza UI/UX case study ── */}
         <NexDriveSection />
 
-        {/* ── 13. Contact / Footer ── */}
+        {/* ── 14. Contact / Footer ── */}
         <ContactSection />
       </div>
     </>

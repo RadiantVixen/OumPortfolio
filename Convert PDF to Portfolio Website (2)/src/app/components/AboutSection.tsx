@@ -95,7 +95,7 @@ export function AboutSection() {
         </div>
 
         {/* Right: Photo */}
-        <div className="flex-1 flex justify-center lg:justify-end">
+        <div className="flex-1 flex justify-center lg:justify-end lg:translate-y-20">
           <div
             className="relative overflow-hidden"
             style={{

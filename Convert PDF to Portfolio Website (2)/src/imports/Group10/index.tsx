@@ -239,7 +239,7 @@ function MacBookAir() {
           </div>
         </div>
       </div>
-      <p className="[word-break:break-word] absolute font-['Inter:Medium',sans-serif] font-medium inset-[68.75%_17.42%_23.68%_65%] leading-[1.5] not-italic text-[#717aba] text-[42px] tracking-[-0.462px] whitespace-nowrap">2025-2026</p>
+      <p className="[word-break:break-word] absolute font-['Inter:Medium',sans-serif] font-medium inset-[68.75%_17.42%_23.68%_65%] leading-[1.5] not-italic text-[#717aba] text-[42px] tracking-[-0.462px] whitespace-nowrap">2027–2028</p>
       <Group6 />
     </div>
   );

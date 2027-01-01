@@ -17,19 +17,6 @@ export function HeroSection() {
       />
 
       <div className="relative z-10 flex flex-col items-center text-center px-6 pt-24 pb-16">
-        {/* "by ATKI Oumkaltoum" */}
-        <p
-          className="mb-4"
-          style={{
-            fontFamily: "'Playball', cursive",
-            fontSize: "clamp(20px, 3vw, 48px)",
-            color: "#000",
-          }}
-        >
-          <span>by </span>
-          <span>ATKI Oumkaltoum</span>
-        </p>
-
         {/* PORTFOLIO heading */}
         <h1
           className="leading-none tracking-tight"
@@ -42,6 +29,19 @@ export function HeroSection() {
         >
           PORTFOLIO
         </h1>
+
+        {/* "by Oumkaltoum Atki" */}
+        <p
+          className="mt-4"
+          style={{
+            fontFamily: "'Playball', cursive",
+            fontSize: "clamp(20px, 3vw, 48px)",
+            color: "#000",
+          }}
+        >
+          <span>by </span>
+          <span>Oumkaltoum Atki</span>
+        </p>
 
         {/* Decorative SVG underlines */}
         <div className="relative flex items-center justify-center gap-2 mt-2 w-full max-w-[700px]">
@@ -56,33 +56,24 @@ export function HeroSection() {
               <path d={svgPaths.p3c14d500} fill="#717ABA" />
             </svg>
           </div>
-          <div className="flex flex-col gap-1">
-            <svg viewBox="0 0 193 47" fill="none" className="w-full max-w-[193px] h-auto">
-              <path d={svgPaths.p96adc00} fill="#717ABA" />
-            </svg>
-            <svg viewBox="0 0 88 25" fill="none" className="w-full max-w-[88px] h-auto mx-auto">
-              <path d={svgPaths.p3ce80400} fill="white" />
-            </svg>
+          <div className="flex-1 flex justify-center">
+            <div
+              className="flex w-full max-w-[212px] items-center justify-center whitespace-nowrap rounded-full bg-[#717aba] px-2 text-[clamp(12px,1.4vw,16px)] font-bold tracking-wide text-white"
+              style={{ aspectRatio: "212 / 64", fontFamily: "'fantasy'" }}
+            >
+              DESIGN
+            </div>
           </div>
-          <div className="flex-1">
-            <svg viewBox="0 0 149 47" fill="none" className="w-full max-w-[149px] h-auto">
-              <path d={svgPaths.p757a900} fill="#F282B0" />
-            </svg>
+          <div className="flex-1 flex justify-center">
+            <div
+              className="flex w-full max-w-[212px] items-center justify-center whitespace-nowrap rounded-full bg-[#f282b0] px-2 text-[clamp(12px,1.4vw,16px)] font-bold tracking-wide text-white"
+              style={{ aspectRatio: "212 / 64", fontFamily: "'fantasy'" }}
+            >
+              2027–2028
+            </div>
           </div>
         </div>
 
-        {/* Year */}
-        <p
-          className="mt-6 tracking-wide"
-          style={{
-            fontFamily: "'Inter', sans-serif",
-            fontWeight: 500,
-            fontSize: "clamp(18px, 2.5vw, 42px)",
-            color: "#717aba",
-          }}
-        >
-          2025–2026
-        </p>
       </div>
 
       {/* Bottom ticker strip */}
@@ -92,7 +83,7 @@ export function HeroSection() {
 }
 
 function TickerBanner() {
-  const items = ["PORTFOLIO", "2026", "PORTFOLIO", "2026", "PORTFOLIO", "2026", "PORTFOLIO", "2026"];
+  const items = ["PORTFOLIO", "2027", "PORTFOLIO", "2027", "PORTFOLIO", "2027", "PORTFOLIO", "2027"];
 
   return (
     <div

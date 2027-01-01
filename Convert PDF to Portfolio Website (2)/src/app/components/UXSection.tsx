@@ -2,6 +2,9 @@ import { useRef, useState, useEffect } from "react";
 import Frame from "../../imports/Frame1-2/index";
 import imgMacBookAir3 from "../../imports/Group10/dd1bd5d41c9eee9b05fe6ce9e2c5afd6d978cc92.png";
 import svgPaths from "../../imports/Group10/svg-wfc57y5erg";
+import imgNexstayCheckout from "../../imports/pdf_assets/Confirmation_et_paiement_page_1.png";
+import imgNexstayConfirmation from "../../imports/pdf_assets/Confirmation_page_1.png";
+import imgLemamerLogo from "../../imports/pdf_assets/LPM_logo_page_2.png";
 
 // Natural Figma canvas dimensions (phone screens repositioned to fit)
 const CANVAS_W = 2500;
@@ -81,6 +84,112 @@ export function UXCategoryCover() {
         >
           UI / UX
         </h2>
+      </div>
+    </section>
+  );
+}
+
+// ── NEXSTAY — booking and confirmation flow ───────────────────────────────
+export function NexstayBookingSection() {
+  return (
+    <section className="relative w-full py-16 md:py-20 px-6 md:px-10" style={{ backgroundColor: "#fcf5eb" }}>
+      <div className="max-w-[1280px] mx-auto">
+        <div className="flex flex-col-reverse md:flex-row md:items-center md:justify-between gap-8 mb-12">
+          <div className="max-w-[760px]">
+            <p
+              className="mb-2"
+              style={{
+                fontFamily: "'La Belle Aurore', cursive",
+                fontSize: "clamp(20px, 2vw, 32px)",
+                color: "#717aba",
+              }}
+            >
+              UI / UX Case study
+            </p>
+            <h3
+              className="mb-4 leading-tight"
+              style={{
+                fontFamily: "'Inter', sans-serif",
+                fontWeight: 600,
+                fontSize: "clamp(24px, 3vw, 38px)",
+                color: "#002a5c",
+              }}
+            >
+              NEXSTAY — Booking &amp; Confirmation
+            </h3>
+            <p
+              style={{
+                fontFamily: "'Inter', sans-serif",
+                fontSize: "clamp(15px, 1.3vw, 18px)",
+                lineHeight: 1.7,
+                color: "#526171",
+              }}
+            >
+              A clear, reassuring reservation journey for Lemamer Property
+              Management: guests review their stay, enter personal and payment
+              details, then receive a concise booking confirmation. The French
+              interface pairs NEXSTAY navy with soft neutrals.
+            </p>
+          </div>
+          <div className="self-center w-[160px] h-[160px] md:w-[190px] md:h-[190px] rounded-2xl overflow-hidden border border-[#e5e7eb] bg-white shrink-0">
+            <img
+              src={imgLemamerLogo}
+              alt="Lemamer Property Management — Votre patrimoine, notre priorité"
+              className="w-full h-full object-contain"
+            />
+          </div>
+        </div>
+
+        <div className="grid grid-cols-1 md:grid-cols-2 items-start gap-6 md:gap-8">
+          <figure className="overflow-hidden rounded-[24px] border border-[#e5e7eb] bg-white shadow-[0_8px_32px_rgba(0,42,92,0.08)]">
+            <figcaption className="px-6 py-4 text-sm font-medium tracking-wide text-[#002a5c]">
+              01 / CONFIRMER ET PAYER
+            </figcaption>
+            <img
+              src={imgNexstayCheckout}
+              alt="NEXSTAY French booking checkout with stay dates, guest details, payment form, and reservation summary"
+              className="block w-full h-auto"
+            />
+          </figure>
+          <div className="flex flex-col gap-6">
+            <figure className="overflow-hidden rounded-[24px] border border-[#e5e7eb] bg-white shadow-[0_8px_32px_rgba(0,42,92,0.08)]">
+              <figcaption className="px-6 py-4 text-sm font-medium tracking-wide text-[#002a5c]">
+                02 / RÉSERVATION CONFIRMÉE
+              </figcaption>
+              <img
+                src={imgNexstayConfirmation}
+                alt="NEXSTAY French reservation confirmation with booking details, guest count, and total paid"
+                className="block w-full h-auto"
+              />
+            </figure>
+            <aside
+              aria-label="Booking flow overview"
+              className="rounded-[24px] border border-[#dfe3ef] bg-[#f0f2f8] p-6 md:p-8"
+            >
+              <h4 className="mb-6 text-lg font-semibold text-[#002a5c]">
+                A booking journey built for confidence
+              </h4>
+              <ol className="space-y-5">
+                {[
+                  ["01", "Review the stay", "Check dates, guest count, and the property summary."],
+                  ["02", "Add guest details", "Keep personal information together in one clear step."],
+                  ["03", "Pay securely", "Review protected payment fields and cancellation terms."],
+                  ["04", "Get confirmation", "See the reservation details and total paid at a glance."],
+                ].map(([number, title, description]) => (
+                  <li key={number} className="flex gap-4">
+                    <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-[#717aba] text-sm font-semibold text-white">
+                      {number}
+                    </span>
+                    <div>
+                      <p className="font-medium text-[#002a5c]">{title}</p>
+                      <p className="mt-1 text-sm leading-relaxed text-[#526171]">{description}</p>
+                    </div>
+                  </li>
+                ))}
+              </ol>
+            </aside>
+          </div>
+        </div>
       </div>
     </section>
   );
