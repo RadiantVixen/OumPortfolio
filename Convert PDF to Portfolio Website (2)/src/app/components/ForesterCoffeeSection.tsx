@@ -6,7 +6,7 @@ import imgCarrier from "../../imports/FORESTER_COFFEE_-_4.png";
 export function ForesterCoffeeSection() {
   return (
     <section
-      className="relative w-full py-20 px-6 md:px-10 overflow-hidden"
+      className="relative w-full py-12 md:py-20 px-4 sm:px-6 md:px-10 overflow-hidden"
       style={{ backgroundColor: "#fcf5eb" }}
     >
       {/* Subtle grid */}
@@ -21,7 +21,7 @@ export function ForesterCoffeeSection() {
       <div className="relative z-10 max-w-[1280px] mx-auto">
 
         {/* ── Header + logo row ── */}
-        <div className="flex flex-col lg:flex-row gap-10 lg:gap-16 items-center mb-14">
+        <div className="flex flex-col lg:flex-row gap-8 lg:gap-16 items-center mb-10 md:mb-14">
 
           {/* Text */}
           <div className="flex-1 max-w-[520px]">
@@ -68,13 +68,11 @@ export function ForesterCoffeeSection() {
           </div>
 
           {/* Logo mark */}
-          <div className="flex-1 flex justify-center lg:justify-end">
+          <div className="w-full lg:w-auto flex-1 flex justify-center lg:justify-end">
             <div
-              className="overflow-hidden"
+              className="w-full max-w-[480px] overflow-hidden rounded-2xl md:rounded-[32px]"
               style={{
-                width: "clamp(240px, 35vw, 480px)",
-                height: "clamp(240px, 35vw, 480px)",
-                borderRadius: "32px",
+                height: "clamp(220px, 70vw, 480px)",
                 backgroundColor: "#f0efed",
               }}
             >
@@ -88,12 +86,12 @@ export function ForesterCoffeeSection() {
         </div>
 
         {/* ── Gallery grid ── */}
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3 sm:gap-5">
 
           {/* Coffee bags — hero, spans 2 cols */}
           <div
-            className="lg:col-span-2 overflow-hidden"
-            style={{ borderRadius: "24px", height: "clamp(240px, 32vw, 440px)" }}
+            className="lg:col-span-2 overflow-hidden rounded-2xl md:rounded-[24px]"
+            style={{ height: "clamp(180px, 65vw, 440px)" }}
           >
             <img
               src={imgBags}
@@ -104,8 +102,8 @@ export function ForesterCoffeeSection() {
 
           {/* Branded cup */}
           <div
-            className="overflow-hidden"
-            style={{ borderRadius: "24px", height: "clamp(240px, 32vw, 440px)" }}
+            className="overflow-hidden rounded-2xl md:rounded-[24px]"
+            style={{ height: "clamp(180px, 65vw, 440px)" }}
           >
             <img
               src={imgCup}
@@ -116,8 +114,8 @@ export function ForesterCoffeeSection() {
 
           {/* Carrier packaging — full width */}
           <div
-            className="sm:col-span-2 lg:col-span-3 overflow-hidden flex items-center justify-center"
-            style={{ borderRadius: "24px", height: "clamp(300px, 38vw, 560px)", backgroundColor: "#f5f4f2" }}
+            className="sm:col-span-2 lg:col-span-3 overflow-hidden flex items-center justify-center rounded-2xl md:rounded-[24px]"
+            style={{ height: "clamp(220px, 70vw, 560px)", backgroundColor: "#f5f4f2" }}
           >
             <img
               src={imgCarrier}

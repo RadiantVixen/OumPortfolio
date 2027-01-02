@@ -7,7 +7,7 @@ import imgMailer from "../../imports/Potted_pals-4.png";
 export function PottedPalsSection() {
   return (
     <section
-      className="relative w-full py-20 px-6 md:px-10 overflow-hidden"
+      className="relative w-full py-12 md:py-20 px-4 sm:px-6 md:px-10 overflow-hidden"
       style={{ backgroundColor: "#fcf5eb" }}
     >
       {/* Subtle grid */}
@@ -22,7 +22,7 @@ export function PottedPalsSection() {
       <div className="relative z-10 max-w-[1280px] mx-auto">
 
         {/* ── Header + hero row ── */}
-        <div className="flex flex-col lg:flex-row gap-10 lg:gap-16 items-start mb-14">
+        <div className="flex flex-col lg:flex-row gap-8 lg:gap-16 items-start mb-10 md:mb-14">
 
           {/* Text */}
           <div className="flex-1 max-w-[480px] lg:pt-4">
@@ -67,13 +67,12 @@ export function PottedPalsSection() {
           </div>
 
           {/* Hero image */}
-          <div className="flex-1 flex justify-end">
+          <div className="w-full lg:w-auto flex-1 flex justify-center lg:justify-end">
             <div
-              className="overflow-hidden w-full"
+              className="w-full overflow-hidden rounded-2xl md:rounded-[32px]"
               style={{
-                maxWidth: "clamp(280px, 45vw, 600px)",
-                height: "clamp(280px, 38vw, 520px)",
-                borderRadius: "32px",
+                maxWidth: "600px",
+                height: "clamp(220px, 70vw, 520px)",
               }}
             >
               <img
@@ -86,12 +85,12 @@ export function PottedPalsSection() {
         </div>
 
         {/* ── Gallery grid ── */}
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3 sm:gap-5">
 
           {/* Seeds display — spans 2 cols on lg */}
           <div
-            className="lg:col-span-2 overflow-hidden"
-            style={{ borderRadius: "24px", height: "clamp(240px, 30vw, 420px)" }}
+            className="lg:col-span-2 overflow-hidden rounded-2xl md:rounded-[24px]"
+            style={{ height: "clamp(180px, 62vw, 420px)" }}
           >
             <img
               src={imgSeeds}
@@ -102,20 +101,20 @@ export function PottedPalsSection() {
 
           {/* Plant box / A-frame */}
           <div
-            className="overflow-hidden"
-            style={{ borderRadius: "24px", height: "clamp(240px, 30vw, 420px)" }}
+            className="overflow-hidden rounded-2xl md:rounded-[24px]"
+            style={{ height: "clamp(180px, 62vw, 420px)" }}
           >
             <img
               src={imgMain}
               alt="Potted Pals A-frame packaging"
-              className="w-full h-full object-cover transition-transform duration-500 hover:scale-105 m-[15px]"
+              className="w-full h-full object-cover transition-transform duration-500 hover:scale-105"
             />
           </div>
 
           {/* Pouch mockup */}
           <div
-            className="overflow-hidden"
-            style={{ borderRadius: "24px", height: "clamp(220px, 26vw, 380px)" }}
+            className="overflow-hidden rounded-2xl md:rounded-[24px]"
+            style={{ height: "clamp(170px, 55vw, 380px)" }}
           >
             <img
               src={imgPouch}
@@ -126,8 +125,8 @@ export function PottedPalsSection() {
 
           {/* Mailer box — spans 2 cols on lg */}
           <div
-            className="lg:col-span-2 overflow-hidden"
-            style={{ borderRadius: "24px", height: "clamp(220px, 26vw, 380px)" }}
+            className="lg:col-span-2 overflow-hidden rounded-2xl md:rounded-[24px]"
+            style={{ height: "clamp(170px, 55vw, 380px)" }}
           >
             <img
               src={imgMailer}

@@ -35,7 +35,7 @@ export function ProjectSection({
   const textBlock = (
     <div className="flex-1 max-w-[500px] flex flex-col justify-center">
       <h3
-        className="mb-6"
+        className="mb-4 md:mb-6"
         style={{
           fontFamily: "'Inter', sans-serif",
           fontWeight: 600,
@@ -57,29 +57,27 @@ export function ProjectSection({
         {description}
       </p>
       {swatches && swatches.length > 0 && (
-        <div className="flex gap-3 mt-8">
+        <div className="flex gap-3 mt-6 md:mt-8">
           {swatches.map((swatch, i) => (
             <div
               key={i}
               title={swatch.label}
-              className="rounded-[10px]"
-              style={{ width: 52, height: 52, backgroundColor: swatch.color }}
+              className="h-10 w-10 rounded-[10px] sm:h-[52px] sm:w-[52px]"
+              style={{ backgroundColor: swatch.color }}
             />
           ))}
         </div>
       )}
-      {brandName && <div className="mt-8">{brandName}</div>}
+      {brandName && <div className="mt-6 md:mt-8">{brandName}</div>}
     </div>
   );
 
   const imageBlock = (
-    <div className="flex-1 flex justify-center">
+    <div className="flex-1 w-full flex justify-center">
       <div
-        className="relative overflow-hidden"
+        className="relative w-full max-w-[600px] overflow-hidden rounded-[28px] md:rounded-[60px]"
         style={{
-          width: "clamp(280px, 45vw, 600px)",
-          height: "clamp(300px, 40vw, 500px)",
-          borderRadius: "60px",
+          height: "clamp(220px, 72vw, 500px)",
           ...(imageStyle || {}),
         }}
       >
@@ -94,12 +92,12 @@ export function ProjectSection({
 
   return (
     <section
-      className="relative w-full py-20 px-6 md:px-10"
+      className="relative w-full py-12 md:py-20 px-4 sm:px-6 md:px-10"
       style={{ backgroundColor: "#fcf5eb" }}
     >
       <div className="max-w-[1280px] mx-auto">
         <div
-          className={`flex flex-col ${imageOnRight ? "lg:flex-row" : "lg:flex-row-reverse"} gap-12 lg:gap-16 items-center`}
+          className={`flex flex-col ${imageOnRight ? "lg:flex-row" : "lg:flex-row-reverse"} gap-8 lg:gap-16 items-center`}
         >
           {textBlock}
           {imageBlock}

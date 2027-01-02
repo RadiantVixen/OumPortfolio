@@ -22,11 +22,11 @@ const logos = [
 export function LogoGallery() {
   return (
     <section
-      className="relative w-full py-20 px-6 md:px-10"
+      className="relative w-full py-12 md:py-20 px-4 sm:px-6 md:px-10"
       style={{ backgroundColor: "#fcf5eb" }}
     >
       <div className="max-w-[1280px] mx-auto">
-        <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 gap-6 md:gap-8 justify-items-center">
+        <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 gap-3 sm:gap-6 md:gap-8 justify-items-center">
           {logos.map((logo) => (
             <LogoItem key={logo.id} img={logo.img} alt={logo.alt} />
           ))}
@@ -40,8 +40,7 @@ export function LogoGallery() {
 function LogoItem({ img, alt }: { img: string; alt: string }) {
   return (
     <div
-      className="relative overflow-hidden transition-transform duration-300 hover:scale-105 cursor-pointer"
-      style={{ width: "220px", height: "220px", borderRadius: "50%" }}
+      className="relative aspect-square w-full max-w-[220px] overflow-hidden rounded-full transition-transform duration-300 hover:scale-105 cursor-pointer"
     >
       <img
         src={img}

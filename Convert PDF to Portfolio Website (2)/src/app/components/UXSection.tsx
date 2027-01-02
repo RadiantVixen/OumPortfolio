@@ -55,8 +55,8 @@ export function UXCategoryCover() {
   return (
     <section
       id="ux"
-      className="relative w-full flex flex-col items-center justify-center overflow-hidden"
-      style={{ backgroundColor: "#717aba", minHeight: "100vh" }}
+      className="relative w-full min-h-[70svh] md:min-h-screen flex flex-col items-center justify-center overflow-hidden"
+      style={{ backgroundColor: "#717aba" }}
     >
       <div
         className="absolute inset-0 pointer-events-none"

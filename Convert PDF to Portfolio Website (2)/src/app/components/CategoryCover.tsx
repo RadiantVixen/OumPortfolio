@@ -12,8 +12,8 @@ export function CategoryCover({ id, title, backgroundColor, starColor }: Categor
   return (
     <section
       id={id}
-      className="relative w-full flex flex-col items-center justify-center overflow-hidden"
-      style={{ backgroundColor, minHeight: "100vh" }}
+      className="relative w-full min-h-[70svh] md:min-h-screen flex flex-col items-center justify-center overflow-hidden"
+      style={{ backgroundColor }}
     >
       {/* Texture overlay */}
       <div
@@ -26,7 +26,7 @@ export function CategoryCover({ id, title, backgroundColor, starColor }: Categor
         }}
       />
 
-      <div className="relative z-10 flex flex-col items-center text-center px-6">
+      <div className="relative z-10 flex flex-col items-center text-center px-4 sm:px-6">
         {/* Star decoration */}
         <div className="mb-8">
           <svg viewBox="0 0 90 90" fill="none" width="72" height="72">
@@ -40,7 +40,7 @@ export function CategoryCover({ id, title, backgroundColor, starColor }: Categor
           style={{
             fontFamily: "'Phudu', sans-serif",
             fontWeight: 700,
-            fontSize: "clamp(60px, 12vw, 150px)",
+            fontSize: "clamp(36px, 10.5vw, 150px)",
             letterSpacing: "-1.65px",
           }}
         >
